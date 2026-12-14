@@ -1,0 +1,15 @@
+# CMake and downloaded dependencies
+build/
+build-*/
+build_*/
+_deps/
+CMakeCache.txt
+CMakeFiles/
+*.spv
+
+# Local settings and verification files
+.DS_Store
+imgui.ini
+tmp/
+*.zip
+/lr_1/Отчет_ЛР1_Фимина.docx
