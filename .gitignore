@@ -13,3 +13,8 @@ imgui.ini
 tmp/
 *.zip
 /lr_1/Отчет_ЛР1_Фимина.docx
+
+# Editor settings
+.vscode/
+*.code-workspace
+CMakeUserPresets.json
